@@ -1,0 +1,17 @@
+{
+  "min_all_delay": 0.36891930022273206,
+  "max_all_delay": 7.79375545282879,
+  "min_avg_delay": 0.9145597401329771,
+  "max_avg_delay": 5.333729305120447,
+  "min_max_delay": 1.0083666667833315,
+  "max_max_delay": 7.79375545282879,
+  "min_task_energy": 25.469882791008274,
+  "max_task_energy": 239.5078298963434,
+  "min_transmission_energy": 1.073626611392672,
+  "max_transmission_energy": 104.078260485128,
+  "min_move_energy": 4632.0,
+  "max_move_energy": 5789.730218976632,
+  "min_load_variance": 0.0,
+  "max_load_variance": 25.0,
+  "max_movement_benefit": 2.0
+}
